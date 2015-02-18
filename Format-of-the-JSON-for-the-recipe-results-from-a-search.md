@@ -2,7 +2,7 @@
 [
 	{
 		"id": 1,
-                "name": "name of the recipe",
+		"name": "name of the recipe",
 		"description": "Short description of recipe?",
 		"contains": [
 						"chicken", 
@@ -13,7 +13,7 @@
 	},
 	{
 		"id": 2,
-                "name": "name of the recipe",
+		"name": "name of the recipe",
 		"description": "Short description of recipe?",
 		"contains": [
 						"chicken", 
@@ -24,7 +24,7 @@
 	},
 	{
 		"id": 3,
-                "name": "name of the recipe",
+		"name": "name of the recipe",
 		"description": "Short description of recipe?",
 		"contains": [
 						"chicken", 
