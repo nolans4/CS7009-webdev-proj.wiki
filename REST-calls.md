@@ -23,3 +23,17 @@
    * Output - Information for one recipe object
    * Format: recipe object, found in wiki
    * URL: 178.62.122.84:8080/recipes?id=2
+
+* Add new recipe
+   * Input - JSON in recipe format
+   * Output - Same JSON
+   * URL - 178.62.122.84:8080/sendRecipe
+
+* Delete recipe
+  * Input - provide id in URL as parameter
+  * Output - HTTP.OK and message if successful
+  * URL - 178.62.122.84:8080/deleteRecipe?id=2
+
+* Random ingredients
+  * Output - 3 ingredient names in a JSON array
+  * URL - 178.62.122.84:8080/random
