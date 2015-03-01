@@ -22,7 +22,7 @@
    * Input - recipe id
    * Output - Information for one recipe object
    * Format: recipe object, found in wiki
-   * URL: 178.62.122.84:8080/recipes?id=2
+   * URL: 178.62.122.84:8080/recipe?id=2
 
 * Add new recipe
    * Input - JSON in recipe format
