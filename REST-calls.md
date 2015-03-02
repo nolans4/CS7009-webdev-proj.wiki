@@ -37,3 +37,12 @@
 * Random ingredients
   * Output - 3 ingredient names in a JSON array
   * URL - 178.62.122.84:8080/random
+
+* Post an image
+  * URL - 178.62.122.84:8080/postImage
+  * Input - file: image file, name: image.jpg
+
+* Get image
+  * URL - 178.62.122.84:8080/getImage?id=0&name=""
+  *(will be removing name param)
+  
