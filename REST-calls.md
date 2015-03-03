@@ -40,9 +40,14 @@
 
 * Post an image
   * URL - 178.62.122.84:8080/postImage
-  * Input - file: image file, name: image.jpg
+  * Input - file: image file, name: image.jpg, recipe_id = ?, description: "some description"
+  * This will return a JSON : {"image_id": 6, "image_name":"image.jpg"}
 
 * Get image
-  * URL - 178.62.122.84:8080/getImage?id=0&name=""
-  *(will be removing name param)
+  * URL - 178.62.122.84:8080/getImage?id=0
+
+* Get the ids of images for a recipe
+  * URL -  178.62.122.84:8080/getImageIds?id=0
+  * Output - This will return a JSON array of the ids of the images - you will need to perform seperate calls using Get image REST service on each of these IDs per recipe
+  
   
