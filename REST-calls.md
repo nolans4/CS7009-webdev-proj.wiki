@@ -46,8 +46,8 @@
 * Get image
   * URL - 178.62.122.84:8080/getImage?id=0
 
-* Get the ids of images for a recipe
-  * URL -  178.62.122.84:8080/getImageIds?id=0
-  * Output - This will return a JSON array of the ids of the images - you will need to perform seperate calls using Get image REST service on each of these IDs per recipe
+* Get random recipe
+  * URL - 178.62.122.84:8080/randomRecipe
+  * Returns JSON of full random recipe
   
   
