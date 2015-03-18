@@ -65,4 +65,9 @@
   * URL - 178.62.122.84:8080/ratings?id=[recipe id]
   * Returns a list of ratings for that recipe
   
-  
+* **Check if rating exists**
+  * URL - 178.62.122.84:8080/ratingExists
+  * Input - {
+  recipeId: 3,
+  addedBy: 8
+  }
