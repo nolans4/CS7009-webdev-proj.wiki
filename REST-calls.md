@@ -71,3 +71,4 @@
   recipeId: 3,
   addedBy: 8
   }
+  * Returns true if exists
