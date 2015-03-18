@@ -49,5 +49,20 @@
 * **Get random recipe**
   * URL - 178.62.122.84:8080/randomRecipe
   * Returns JSON of full random recipe
+
+* **Add new rating to recipe**
+  * URL - 178.62.122.84:8080/sendRating
+  * Post Input as: 
+              {
+                recipeId: 1,
+                addedBy: "Sarah Nolan",
+                description: "Worked out really well!",
+                rating: 4
+               }
+  * Will return the object back
+
+* **View all ratings for recipe**
+  * URL - 178.62.122.84:8080/ratings?id=[recipe id]
+  * Returns a list of ratings for that recipe
   
   
